@@ -1,0 +1,15 @@
+body{
+    background-color: #e7cff9c0;
+    padding: 30px;
+} 
+div{
+    background-color: #e7cff9;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 40px;
+    color: #511f5c;
+}
+.index {text-align: center; }
+h3, h4, h5{ color: #29274c;}
+p{ font-size: 15px;}
+a{ font-size: 12px;}
